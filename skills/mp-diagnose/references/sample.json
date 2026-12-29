@@ -1,0 +1,9 @@
+[
+  {"url":"https://example.invalid/a", "seq":1, "title":"Sample A", "status":"failed"},
+  {"url":"https://example.invalid/b", "seq":1, "title":"Sample A", "status":"skipped"},
+  {"url":"https://example.invalid/c", "seq":1, "title":"Sample C", "status":"stored", "body_ok":true, "images_expected":3, "images_verified":2},
+  {"url":"https://example.invalid/a", "seq":2, "title":"Sample A", "status":"stored", "body_ok":true, "images_expected":2, "images_verified":2},
+  {"url":"https://example.invalid/d", "seq":1, "title":"Sample D", "status":"stored", "body_ok":true},
+  {"url":"https://example.invalid/e", "seq":1, "title":"Sample E", "status":"failed"},
+  {"url":"https://example.invalid/f", "seq":1, "title":"Sample F", "status":"stored", "body_ok":true, "images_expected":0, "images_verified":0}
+]

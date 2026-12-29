@@ -1,0 +1,36 @@
+{
+  "automatic": [
+    "cf-cli",
+    "cloudflare",
+    "e2e",
+    "how",
+    "mp-diagnose",
+    "neat-freak",
+    "refactoring",
+    "workers-best-practices",
+    "workers-development",
+    "wrangler"
+  ],
+  "manual": [
+    "automate-me",
+    "be-delusional",
+    "cloudflare-app-bootstrap",
+    "cloudflare-one",
+    "create-verification-skill",
+    "durable-objects",
+    "extract-taste",
+    "formal",
+    "frameworks-on-cloudflare",
+    "frontend",
+    "gateway-workers",
+    "manage-taskboard",
+    "nextjs-on-cloudflare",
+    "pair",
+    "software-craft-glossary",
+    "statechart",
+    "task-based-eval",
+    "vlmkit",
+    "web-perf",
+    "workers-profiling"
+  ]
+}

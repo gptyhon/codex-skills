@@ -1,0 +1,7 @@
+interface:
+  display_name: "Pair · 结对协作"
+  short_description: "先调查和澄清需求，用自然语言确认关键决策，获准后分阶段执行"
+  default_prompt: "请用 $pair 和我一起梳理这个任务，先确认目标与边界，等我明确同意后再动手。"
+
+policy:
+  allow_implicit_invocation: false

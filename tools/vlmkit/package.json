@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@mizchi/vlmkit": "0.30.0",
+    "playwright": "1.61.1"
+  }
+}
